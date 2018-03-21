@@ -1,6 +1,6 @@
 ArchivesSpace features a powerful RESTful API that we use for multiple purposes, including the [batch DAO workflow](https://github.com/BCDigLib/bc-aspace/tree/master/batch_dao). Once you understand the basics of the API, you can use it to programmatically retrieve any data you need from an ArchivesSpace repository. For more complicated data wrangling tasks, it's often easier to use the API than to query the database directly.
 
-# Authentication
+## Authentication
 Not all API calls require authentication, but most of them do, so it's generally a good idea to authenticate before you get started. The authentication endpoint looks like this: http://your.archivesspace.instance:8089/users/admin/login
 
 Note the use of port 8089, which is used for all API calls.
@@ -23,7 +23,7 @@ The only thing we care about here is the session ID -- that long string at the b
 SESSION=6798221c0bcb9cd5f2ec705fa02b7aa4a3d1a5a440c79d1ad67774752a3b8a08
 ```
 
-# Making API Calls
+## Making API Calls
 _Note: Though the examples in this section are all GET requests, the ASpace API supports full CRUD operations. The [reference guide](http://archivesspace.github.io/archivesspace/api/#archivesspace-rest-api) includes all of the endpoints and should be your first stop when you use the API._
 
 Calling the ASpace API is just a matter of sending an HTTP request with the session ID in the headers. Generally, the endpoint format for GET requests looks like this: `http://your.archivesspace.instance:8089/repositories/:repo_id/:record_type/:record_id`
@@ -44,8 +44,8 @@ curl -H "X-ArchivesSpace-Session: $SESSION" "http://localhost:8089/repositories/
 
 All ArchivesSpace API calls return JSON, which can be parsed with relative ease. (There are libraries in [Python](https://docs.python.org/2/library/json.html) and [Ruby](http://ruby-doc.org/stdlib-2.4.0/libdoc/json/rdoc/JSON.html), to name a couple).
 
-# Examples
+## Examples
 See https://github.com/BCDigLib/bc-aspace/tree/master/api-examples.
 
-# Reference
+## Reference
 * [ArchivesSpace API Reference](http://archivesspace.github.io/archivesspace/api): official API documentation that lists all of the endpoints.
