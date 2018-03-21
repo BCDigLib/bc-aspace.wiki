@@ -45,7 +45,7 @@ curl -H "X-ArchivesSpace-Session: $SESSION" "http://localhost:8089/repositories/
 All ArchivesSpace API calls return JSON, which can be parsed with relative ease. (There are libraries in [Python](https://docs.python.org/2/library/json.html) and [Ruby](http://ruby-doc.org/stdlib-2.4.0/libdoc/json/rdoc/JSON.html), to name a couple).
 
 # Examples
-Forthcoming.
+See https://github.com/BCDigLib/bc-aspace/tree/master/api-examples.
 
 # Reference
 * [ArchivesSpace API Reference](http://archivesspace.github.io/archivesspace/api): official API documentation that lists all of the endpoints.
